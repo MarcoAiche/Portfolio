@@ -9,7 +9,7 @@ function App() {
     const handleResize = () => {
       setIsMobile(window.innerWidth < 720);
     };
-
+    console.log("test");
     window.addEventListener("resize", handleResize);
 
     return () => {
